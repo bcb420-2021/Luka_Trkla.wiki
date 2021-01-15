@@ -1,0 +1,66 @@
+__TOC__
+==Time-Management==
+{| class="wikitable"
+|-
+! Total Time
+! Estimated Time
+! Start Date
+! Date Completed
+|-
+| 1 Hour
+| 1 Hour
+| 15 JAN 2021
+| 15 JAN 2021
+|-
+|}
+<!-- Table Format derived from https://en.wikipedia.org/wiki/Help:Table -->
+==Plagiarism & Academic Integrity==
+*Note! Github MediaWiki doesn't support embedded external links in standard format, therefore, in the bottom of the journal entry I have included all the links next to their associated link number.
+;Objectives
+*To understand University policies regarding plagiarism and best practices to avoid committing it, including citation methods.
+;Tasks
+*Read Plagiarism & Academic Integrity Unit <sup>[1]</sup>
+*Complete the associated tasks for the Plagiarism & Academic Integrity Unit
+
+**Visit the sites in Task 4 <sup>[2]</sup>:
+*** 'Smart Strategies (OSAI)'<sup>[3]</sup>
+***'How Not to Plagiarize (UofT Writing Advice)'<sup>[4]</sup>
+***'Quoting (UofT Writing Advice)'<sup>[9]</sup>
+*** Paraphrasing & Summarizing (UofT Writing Advice)'<sup>[5]</sup>
+***Standard Documentation Formats<sup>[6]</sup>.
+**Produce the three types of reference citation models outlined in Task 4: <sup>[2]</sup>:
+
+==Progress==
+*I used this task as an opportunity to brush up on my understanding of University policy on committing plagiarism, and how committing plagiarism is a form of academic misconduct, which can have negative consequences on the offender.
+*I refreshed my understanding of the 5 provided articles. I had gained familiarity with these articles in previous courses, but I thought it would be beneficial for myself to review them. The greatest value I gained from doing this review was to recall what are the different ways each type of information is cited. Recall, the course suggests that 'everything' must be cited, therefore 'everything' must have a method for being cited.
+*I have produced the 3 models here:
+** For model 1: The experiment's procedure for treating osteoarthritis patients with aspartame was derived from methods in 'Clin Pharmacol Ther.', in the article Treatment of osteoarthritis with aspartame''. An article suggested that APA citation is best for this: 'Edmundson AB, Manion CV. Treatment of osteoarthritis with aspartame. Clin Pharmacol Ther. 1998 May;63(5):580-93. doi: 10.1016/S0009-9236(98)90109-6. PMID: 9630831.' ***
+** For model 2, the code is derived from:
+ ID$time <- 0:6
+ ID[ID$time == 6, "time"] <- runif(100, 6, 7)
+which was published here <sup>[7]</sup> by David Arenburg.
+** For model 3, The Welcome message (Welcome to the ExampleStudent wiki!) was derived from ExampleStudent's only journal page entry, found on link <sup>[8]</sup>.
+
+==Conclusion==
+This section served as reminder/teachable moment that not giving credit for ideas that are not your own lacks integrity, and punishments can be given for this. This section also offers a vast array of tips, tricks, and solutions to not commit plagiarism.
+;Next Steps
+:To work on the section pertaining to Docker.
+==Notes & References==
+[1]
+[https://bcb420-2021.github.io/General_course_prep/plagiarism.html] <br>
+[2]
+[https://bcb420-2021.github.io/General_course_prep/plagiarism.html#task-4]<br>
+[3]
+[https://www.academicintegrity.utoronto.ca/smart-strategies/ Smart Strategies (OSAI)]<br>
+[4]
+[http://advice.writing.utoronto.ca/using-sources/how-not-to-plagiarize/ How Not to Plagiarize (UofT Writing Advice)]<br>
+[5]
+[http://advice.writing.utoronto.ca/using-sources/paraphrase/ Paraphrasing & Summarizing (UofT Writing Advice)]<br>
+[6]
+[http://advice.writing.utoronto.ca/using-sources/documentation/ Standard Documentation Formats]<br>
+[7]
+[https://stackoverflow.com/questions/26473693/generate-random-number-in-a-for-loop-in-r-software StackOverflow External Link]<br>
+[8]
+[https://github.com/bcb420-2021/ExampleStudent/wiki ExampleStudent Journal]<br>
+[9]
+[http://advice.writing.utoronto.ca/using-sources/quotations/Quoting (UofT Writing Advice)]
