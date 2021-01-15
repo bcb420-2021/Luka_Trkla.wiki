@@ -11,4 +11,4 @@ __TOC__
 * '''Email:''' [mailto:luka.trkla@mail.utoronto.ca luka.trkla@mail.utoronto.ca]
 
 ==Journal Entries==
-* '''Entry #1''' - [[ Plagiarism & Academic Integrity |https://github.com/bcb420-2021/Luka_Trkla/wiki/plagiarism]]
+* '''Entry #1''' - [[ Plagiarism & Academic Integrity |https://github.com/bcb420-2021/Luka_Trkla/wiki/Plagiarism-&-Academic-Integrity]]
