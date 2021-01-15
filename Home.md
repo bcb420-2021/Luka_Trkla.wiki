@@ -1,5 +1,7 @@
 Luka Trkla's Journal Page
+
 __TOC__
+
 ==My info==
 
 * '''Name''': Luka Trkla
