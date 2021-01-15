@@ -28,10 +28,10 @@ __TOC__
 **To be clear, I am running Windows 10 HOME, for others following my steps. 
 **In BIOS of computer, I enabled Intel(R) Virtualization Technology. Depending on your computer's hardware and firmware, this can vary. But look out for terms in BIOS with 'VT' or 'Virtualization' in them. I checked on multiple computers and the virtualization feature is not standard across all computers.
 **Restarted computer, ran Docker Desktop, was met with a new error: 'WSL 2 installation is incomplete.
-The WSL 2 Linux kernel is now installed using a separate MSI update package.
-Please click the link and follow the instructions to install the kernel update:
-https://aka.ms/wsl2kernel <sup>[3]</sup>
-Please Restart after installing the Linux kernel.'
+**The WSL 2 Linux kernel is now installed using a separate MSI update package.
+**Please click the link and follow the instructions to install the kernel update:
+**https://aka.ms/wsl2kernel <sup>[3]</sup>
+**Please Restart after installing the Linux kernel.'
 **I followed the steps on the above page, and downloaded and executed 'WSL2 Linux kernel update package for x64 machines'. 
 https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi <sup>[4]</sup>
 Restarted Docker Desktop and after that it worked without an issue.
