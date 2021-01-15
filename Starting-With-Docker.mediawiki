@@ -37,7 +37,8 @@ https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi <sup>[4
 Restarted Docker Desktop and after that it worked without an issue.
 *I learned about Docker from the Docker Get Started Guide: https://docker-curriculum.com/ <sup>[5]</sup>
 *Used the following Docker pull command in Windows cmd:
- docker pull risserlin/bcb420-base-image <sup>[6]</sup>
+ docker pull risserlin/bcb420-base-image
+<sup>[6]</sup>
 *Within Docker, which is now operational, I was able to fulfill the assignment criteria to make a directory for the course, made both the container and an image from the course bcb420 Dockerfile. I also tinkered around with the container infallible_gauss for fun, as well as Docker as a tool in general.
 
 
