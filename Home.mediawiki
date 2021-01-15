@@ -1,4 +1,4 @@
-Luka Trkla's Journal Page
+=Luka Trkla's Page=
 
 __TOC__
 
@@ -6,9 +6,9 @@ __TOC__
 
 * '''Name''': Luka Trkla
 * '''Github Handle:''' lukatrkla
-* '''Link to course Repo:''' [[Here |https://github.com/bcb420-2021/Luka_Trkla|]]
+* '''Link to Course Repo:''' [[Here |https://github.com/bcb420-2021/Luka_Trkla]]
 * '''Program & Year:''' Bioinformatics & Computational Biology Student, 4th Year
 * '''Email:''' [mailto:luka.trkla@mail.utoronto.ca luka.trkla@mail.utoronto.ca]
 
 ==Journal Entries==
-* '''Entry #1''' - [[ Sample Name | Sample Subpage to wiki]
+* '''Entry #1''' - [[ Sample Name | Sample Subpage to wiki]]
