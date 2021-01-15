@@ -1,0 +1,55 @@
+__TOC__
+==Time-Management==
+{| class="wikitable"
+|-
+! Total Time
+! Estimated Time
+! Start Date
+! Date Completed
+|-
+| 45 Min.
+| 30 Min.
+| 15 JAN 2021
+| 15 JAN 2021
+|-
+|}
+<!-- Table Format derived from https://en.wikipedia.org/wiki/Help:Table -->
+==Using Docker==
+;Objectives
+*Complete the course lecture on docker to learn about what it does, and how it solves problems related to dependency compatibility in a work pipeline.
+*To download & install [https://www.docker.com/products/docker-desktop Docker Desktop.]<sup>[1]</sup>
+*To 'create a new image and container from the bcb420 Dockerfile'.
+==Progress==
+*I went through the course lecture on Docker, and feel that I understand what it attempts to do reasonably well. I talk about these further in this journal's conclusion.
+*I had no issue downloading Docker Desktop from the cite provided by the assignment. When I attempted to run it, however, issues began to emerge:
+**'Docker failed to initialize. One or more errors occurred.' was displayed on my screen as a pop-up.
+** When I pressed on Docker Desktop program again, the app presented another pop-up, saying 'Hardware assisted virtualization and data execution protection must be enabled in the BIOS. See https://docs.docker.com/docker-for-windows/troubleshoot/#virtualization'<sup>[2]</sup>
+**I followed the link, and worked through the steps. When in 'Windows Features', I noticed that the prerequisites for Docker were not capable of being opened, like Hyper-V Platform, due to 'Virtualization support being disabled in the firmware.'
+**To be clear, I am running Windows 10 HOME, for others following my steps. 
+**In BIOS of computer, I enabled Intel(R) Virtualization Technology. Depending on your computer's hardware and firmware, this can vary. But look out for terms in BIOS with 'VT' or 'Virtualization' in them. I checked on multiple computers and the virtualization feature is not standard across all computers.
+**Restarted computer, ran Docker Desktop, was met with a new error: 'WSL 2 installation is incomplete.
+The WSL 2 Linux kernel is now installed using a separate MSI update package.
+Please click the link and follow the instructions to install the kernel update:
+https://aka.ms/wsl2kernel <sup>[3]</sup>
+Please Restart after installing the Linux kernel.'
+**I followed the steps on the above page, and downloaded and executed 'WSL2 Linux kernel update package for x64 machines'. 
+https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi <sup>[4]</sup>
+Restarted Docker Desktop and after that it worked without an issue.
+*I learned about Docker from the Docker Get Started Guide: https://docker-curriculum.com/ <sup>[5]</sup>
+*Used the following Docker pull command in Windows cmd:
+ docker pull risserlin/bcb420-base-image <sup>[6]</sup>
+*Within Docker, which is now operational, I was able to fulfill the assignment criteria to make a directory for the course, made both the container and an image from the course bcb420 Dockerfile. I also tinkered around with the container infallible_gauss for fun, as well as Docker as a tool in general.
+
+
+==Conclusion==
+Docker is the container platform that we utilize in this course. It's particularly effective for bioinformatics due to the ease and reliability with which we can reliably build environments. It allows us to specify what operating system to build upon, what r packages, what versions of those packages are being used.
+;Next Steps
+:Continue Learning about the features associated with Docker.
+
+==Notes & References==
+[1] [https://www.docker.com/products/docker-desktop Docker Desktop.]
+[2] [https://docs.docker.com/docker-for-windows/troubleshoot/#virtualization Virtualization for Docker]
+[3] [https://aka.ms/wsl2kernel Kernel Package]
+[4] [https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi Linux update]
+[5] [https://docker-curriculum.com/ docker start guide]
+[6] [https://hub.docker.com/r/risserlin/bcb420-base-image bcb420 base image]
