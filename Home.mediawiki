@@ -12,4 +12,4 @@ __TOC__
 
 ==Journal Entries==
 * '''Entry #1''' - [[ Plagiarism & Academic Integrity |https://github.com/bcb420-2021/Luka_Trkla/wiki/Plagiarism-&-Academic-Integrity]]
-* '''Entry #2''' - [[ Starting With Docker |https://github.com/bcb420-2021/Luka_Trkla/wiki/Starting_With_Docker]]
+* '''Entry #2''' - [[ Starting With Docker |https://github.com/bcb420-2021/Luka_Trkla/wiki/Starting-With-Docker]]
